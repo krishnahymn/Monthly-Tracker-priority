@@ -1,38 +1,49 @@
-.App {
+*{
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: #FAF2FA;
+  /* color: #ffffff; */
+}
+.formlayout {
+  margin: 20px;
+}
+.formheading {
+  margin-bottom: 20px;
+}
+.fomrname{
+  margin-bottom: 10px;
+}
+.submitclass{
+  background: #182E6F;
+  padding: 10px 20px;
+  color: #ffffff;
+  font-size: 18px;
+  margin: 20px 0 40px 0;
+}
+.inputclass {
+  border: 1px solid #182E6F;
+  margin-left: 5px;
+  font-size: 18px;
+}
+.lableclass {
+  font-size: 18px;
+}
+.tableheading {
   text-align: center;
+  font-size: 30px;
+  margin-bottom: 20px;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.theading {
+  font-size: 16px;
+  padding: 20px;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.trclass {
+  margin: 10px;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.tbclass {
+  border: 1px solid #182E6F;
 }
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.tbclass td {
+  border: 1px solid #182E6F;
 }
